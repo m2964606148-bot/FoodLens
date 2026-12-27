@@ -1,0 +1,198 @@
+[
+  {
+    "id": "cn_rice_cooked",
+    "name": "米饭",
+    "aliases": ["rice", "白米饭", "蒸米饭"],
+    "per100g": { "calories": 116, "protein": 2.6, "fat": 0.3, "carbs": 25.9 },
+    "source": "参考：中国食物成分表"
+  },
+  {
+    "id": "cn_congee",
+    "name": "白粥",
+    "aliases": ["粥", "大米粥"],
+    "per100g": { "calories": 46, "protein": 1.1, "fat": 0.3, "carbs": 9.9 },
+    "source": "参考：中国食物成分表"
+  },
+  {
+    "id": "cn_noodles_cooked",
+    "name": "面条（煮熟）",
+    "aliases": ["noodles", "面条", "挂面"],
+    "per100g": { "calories": 110, "protein": 3.6, "fat": 0.4, "carbs": 22.8 },
+    "source": "参考：中国食物成分表"
+  },
+  {
+    "id": "cn_mantou",
+    "name": "馒头",
+    "aliases": ["steamed bread"],
+    "per100g": { "calories": 223, "protein": 7.0, "fat": 1.1, "carbs": 47.0 },
+    "source": "参考：中国食物成分表"
+  },
+  {
+    "id": "cn_wholewheat_bread",
+    "name": "全麦面包",
+    "aliases": ["whole wheat bread", "面包"],
+    "per100g": { "calories": 246, "protein": 8.5, "fat": 3.4, "carbs": 47.0 },
+    "source": "参考：USDA FoodData Central"
+  },
+  {
+    "id": "cn_oats_dry",
+    "name": "燕麦片（干）",
+    "aliases": ["oats", "燕麦"],
+    "per100g": { "calories": 377, "protein": 13.2, "fat": 6.5, "carbs": 66.9 },
+    "source": "参考：USDA FoodData Central"
+  },
+  {
+    "id": "cn_egg_boiled",
+    "name": "鸡蛋（煮）",
+    "aliases": ["egg", "水煮蛋", "鸡蛋"],
+    "per100g": { "calories": 144, "protein": 13.3, "fat": 8.8, "carbs": 2.8 },
+    "source": "参考：中国食物成分表"
+  },
+  {
+    "id": "cn_chicken_breast",
+    "name": "鸡胸肉（熟，去皮）",
+    "aliases": ["chicken breast", "鸡胸肉", "鸡胸"],
+    "per100g": { "calories": 165, "protein": 31.0, "fat": 3.6, "carbs": 0.0 },
+    "source": "参考：USDA FoodData Central"
+  },
+  {
+    "id": "cn_chicken_thigh",
+    "name": "鸡腿肉（熟，去皮）",
+    "aliases": ["chicken thigh", "鸡腿肉"],
+    "per100g": { "calories": 209, "protein": 26.0, "fat": 10.9, "carbs": 0.0 },
+    "source": "参考：USDA FoodData Central"
+  },
+  {
+    "id": "cn_beef_lean",
+    "name": "瘦牛肉（熟）",
+    "aliases": ["beef", "牛肉"],
+    "per100g": { "calories": 250, "protein": 26.0, "fat": 15.0, "carbs": 0.0 },
+    "source": "参考：USDA FoodData Central"
+  },
+  {
+    "id": "cn_pork_lean",
+    "name": "瘦猪肉（熟）",
+    "aliases": ["pork", "猪肉"],
+    "per100g": { "calories": 143, "protein": 20.3, "fat": 6.2, "carbs": 1.5 },
+    "source": "参考：中国食物成分表"
+  },
+  {
+    "id": "cn_salmon",
+    "name": "三文鱼（熟）",
+    "aliases": ["salmon"],
+    "per100g": { "calories": 208, "protein": 20.4, "fat": 13.4, "carbs": 0.0 },
+    "source": "参考：USDA FoodData Central"
+  },
+  {
+    "id": "cn_shrimp",
+    "name": "虾（煮熟）",
+    "aliases": ["shrimp", "虾仁"],
+    "per100g": { "calories": 99, "protein": 24.0, "fat": 0.3, "carbs": 0.2 },
+    "source": "参考：USDA FoodData Central"
+  },
+  {
+    "id": "cn_tofu_firm",
+    "name": "北豆腐",
+    "aliases": ["tofu", "豆腐"],
+    "per100g": { "calories": 116, "protein": 12.2, "fat": 4.8, "carbs": 2.0 },
+    "source": "参考：中国食物成分表"
+  },
+  {
+    "id": "cn_milk_whole",
+    "name": "全脂牛奶",
+    "aliases": ["milk", "牛奶"],
+    "per100g": { "calories": 64, "protein": 3.3, "fat": 3.6, "carbs": 4.8 },
+    "source": "参考：中国食物成分表"
+  },
+  {
+    "id": "cn_yogurt_plain",
+    "name": "原味酸奶",
+    "aliases": ["yogurt", "酸奶"],
+    "per100g": { "calories": 72, "protein": 2.5, "fat": 2.7, "carbs": 9.3 },
+    "source": "参考：中国食物成分表"
+  },
+  {
+    "id": "cn_soymilk",
+    "name": "无糖豆浆",
+    "aliases": ["soy milk", "豆浆"],
+    "per100g": { "calories": 31, "protein": 3.0, "fat": 1.6, "carbs": 1.2 },
+    "source": "参考：中国食物成分表"
+  },
+  {
+    "id": "cn_apple",
+    "name": "苹果",
+    "aliases": ["apple"],
+    "per100g": { "calories": 53, "protein": 0.2, "fat": 0.2, "carbs": 13.5 },
+    "source": "参考：中国食物成分表"
+  },
+  {
+    "id": "cn_banana",
+    "name": "香蕉",
+    "aliases": ["banana"],
+    "per100g": { "calories": 93, "protein": 1.4, "fat": 0.2, "carbs": 22.0 },
+    "source": "参考：中国食物成分表"
+  },
+  {
+    "id": "cn_orange",
+    "name": "橙子",
+    "aliases": ["orange"],
+    "per100g": { "calories": 48, "protein": 0.8, "fat": 0.2, "carbs": 11.1 },
+    "source": "参考：中国食物成分表"
+  },
+  {
+    "id": "cn_grape",
+    "name": "葡萄",
+    "aliases": ["grape"],
+    "per100g": { "calories": 44, "protein": 0.5, "fat": 0.2, "carbs": 10.3 },
+    "source": "参考：中国食物成分表"
+  },
+  {
+    "id": "cn_broccoli",
+    "name": "西兰花（熟）",
+    "aliases": ["broccoli"],
+    "per100g": { "calories": 36, "protein": 4.1, "fat": 0.6, "carbs": 4.3 },
+    "source": "参考：中国食物成分表"
+  },
+  {
+    "id": "cn_tomato",
+    "name": "番茄",
+    "aliases": ["tomato", "西红柿"],
+    "per100g": { "calories": 20, "protein": 0.9, "fat": 0.2, "carbs": 4.0 },
+    "source": "参考：中国食物成分表"
+  },
+  {
+    "id": "cn_cucumber",
+    "name": "黄瓜",
+    "aliases": ["cucumber"],
+    "per100g": { "calories": 16, "protein": 0.8, "fat": 0.2, "carbs": 2.9 },
+    "source": "参考：中国食物成分表"
+  },
+  {
+    "id": "cn_sweet_potato",
+    "name": "蒸红薯",
+    "aliases": ["sweet potato", "红薯"],
+    "per100g": { "calories": 86, "protein": 1.6, "fat": 0.2, "carbs": 20.1 },
+    "source": "参考：USDA FoodData Central"
+  },
+  {
+    "id": "cn_corn",
+    "name": "煮玉米",
+    "aliases": ["corn", "玉米"],
+    "per100g": { "calories": 96, "protein": 3.4, "fat": 1.5, "carbs": 21.0 },
+    "source": "参考：中国食物成分表"
+  },
+  {
+    "id": "cn_avocado",
+    "name": "牛油果",
+    "aliases": ["avocado"],
+    "per100g": { "calories": 160, "protein": 2.0, "fat": 14.7, "carbs": 8.5 },
+    "source": "参考：USDA FoodData Central"
+  },
+  {
+    "id": "cn_peanut_roasted",
+    "name": "花生（熟）",
+    "aliases": ["peanut", "花生"],
+    "per100g": { "calories": 567, "protein": 25.8, "fat": 49.2, "carbs": 16.1 },
+    "source": "参考：USDA FoodData Central"
+  }
+]
